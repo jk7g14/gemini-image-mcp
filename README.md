@@ -84,6 +84,10 @@ To start the MCP server by hand, run `npm start` (it runs `node server.js`).
 - **model**: default `gemini-3-pro-image-preview`
 - Gemini API documentation: https://ai.google.dev/gemini-api/docs/image-generation
 
+## License
+
+MIT. See [LICENSE](LICENSE).
+
 ## 한국어
 
 Gemini API를 활용한 이미지 생성/편집 도구. MCP 서버와 JS 모듈 두 가지 방식으로 사용 가능.
